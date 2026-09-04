@@ -1,0 +1,638 @@
+{
+  "temperature": [
+    {
+      "condition": "cold",
+      "range": {
+        "metric": [
+          -100.0,
+          10.0
+        ],
+        "imperial": [
+          -148.0,
+          50.0
+        ]
+      },
+      "clothing": [
+        "Jacket",
+        "Long Pants",
+        "Boots",
+        "Hat",
+        "Gloves"
+      ],
+      "colorscale": "Blues"
+    },
+    {
+      "condition": "mild",
+      "range": {
+        "metric": [
+          10.0,
+          25.0
+        ],
+        "imperial": [
+          50.0,
+          77.0
+        ]
+      },
+      "clothing": [
+        "Sweater",
+        "Jeans",
+        "Sneakers",
+        "Scarf"
+      ],
+      "colorscale": "Greens"
+    },
+    {
+      "condition": "mild summer day",
+      "range": {
+        "metric": [
+          25.0,
+          30.0
+        ],
+        "imperial": [
+          77.0,
+          86.0
+        ]
+      },
+      "clothing": [
+        "Light T-shirt",
+        "Shorts",
+        "Sandals",
+        "Sunhat"
+      ],
+      "colorscale": "Oranges"
+    },
+    {
+      "condition": "hot summer day",
+      "range": {
+        "metric": [
+          31.0,
+          35.0
+        ],
+        "imperial": [
+          87.8,
+          95.0
+        ]
+      },
+      "clothing": [
+        "Tank Top",
+        "Shorts",
+        "Flip-flops",
+        "Sunglasses",
+        "Sunhat"
+      ],
+      "colorscale": "Yellows"
+    },
+    {
+      "condition": "hot",
+      "range": {
+        "metric": [
+          35.0,
+          100.0
+        ],
+        "imperial": [
+          95.0,
+          212.0
+        ]
+      },
+      "clothing": [
+        "Light Clothing",
+        "Shorts",
+        "Sandals",
+        "Wide-brimmed Hat",
+        "Sunglasses",
+        "Sunscreen"
+      ],
+      "colorscale": "Reds"
+    }
+  ],
+  "humidity": [
+    {
+      "condition": "very dry",
+      "range": [
+        0,
+        15
+      ],
+      "items": [
+        "Lip balm",
+        "Heavy moisturizer"
+      ],
+      "clothing": [
+        "Moisture-wicking fabric",
+        "Layered clothing"
+      ]
+    },
+    {
+      "condition": "dry",
+      "range": [
+        15,
+        30
+      ],
+      "items": [
+        "Moisturizer"
+      ],
+      "clothing": [
+        "Lightweight fabric",
+        "Comfortable fit"
+      ]
+    },
+    {
+      "condition": "moderate",
+      "range": [
+        30,
+        70
+      ],
+      "items": [
+        "Light moisturizer"
+      ],
+      "clothing": [
+        "Breathable fabric",
+        "Casual wear"
+      ]
+    },
+    {
+      "condition": "humid",
+      "range": [
+        70,
+        90
+      ],
+      "items": [
+        "Dehumidifier",
+        "Refreshing facial mist"
+      ],
+      "clothing": [
+        "Loose clothing",
+        "Cooling fabrics"
+      ]
+    }
+  ],
+  
+  "windSpeed": [
+    {
+      "condition": "calm",
+      "range": [
+        0,
+        5
+      ],
+      "clothing": [
+        "Light Jacket",
+        "Sun Hat"
+      ],
+      "items": [
+        "Sunscreen",
+        "Water Bottle"
+      ]
+    },
+    {
+      "condition": "breezy",
+      "range": [
+        5,
+        10
+      ],
+      "clothing": [
+        "Windbreaker",
+        "Hat",
+        "Sunglasses"
+      ],
+      "items": [
+        "Lip Balm",
+        "Hand Sanitizer"
+      ]
+    },
+    {
+      "condition": "windy",
+      "range": [
+        10,
+        25
+      ],
+      "clothing": [
+        "Heavy Jacket",
+        "Scarf",
+        "Gloves"
+      ],
+      "items": [
+        "Face Mask",
+        "Tissue"
+      ]
+    },
+    {
+      "condition": "very windy",
+      "range": [
+        25,
+        50
+      ],
+      "clothing": [
+        "Heavy Jacket",
+        "Scarf",
+        "Gloves",
+        "Windproof Pants"
+      ],
+      "items": [
+        "Emergency Kit",
+        "Weather Radio"
+      ]
+    },
+    {
+      "condition": "extreme",
+      "range": [
+        50,
+        100
+      ],
+      "clothing": [
+        "Extreme Weather Jacket",
+        "Windproof Pants",
+        "Thermal Gloves",
+        "Goggles"
+      ],
+      "items": [
+        "Emergency Contact Info",
+        "First Aid Kit"
+      ]
+    }
+  ],
+  "precipitationIntensity": [
+    {
+      "condition": "none",
+      "range": [
+        0,
+        0
+      ],
+      "clothing": [
+        "Sun Hat",
+        "Sunglasses"
+      ]
+    },
+    {
+      "condition": "mist",
+      "range": [
+        0,
+        0.1
+      ],
+      "clothing": [
+        "Light Jacket"
+      ]
+    },
+    {
+      "condition": "light",
+      "range": [
+        0.1,
+        1
+      ],
+      "clothing": [
+        "Umbrella",
+        "Water-Resistant Jacket"
+      ]
+    },
+    {
+      "condition": "moderate",
+      "range": [
+        1,
+        5
+      ],
+      "clothing": [
+        "Raincoat",
+        "Waterproof Boots",
+        "Umbrella"
+      ]
+    },
+    {
+      "condition": "heavy",
+      "range": [
+        5,
+        25
+      ],
+      "clothing": [
+        "Raincoat",
+        "Waterproof Boots",
+        "Waterproof Pants",
+        "Water-Resistant Gloves"
+      ]
+    },
+    {
+      "condition": "extreme",
+      "range": [
+        25,
+        100
+      ],
+      "clothing": [
+        "Extreme Weather Jacket",
+        "Waterproof Boots",
+        "Waterproof Pants",
+        "Waterproof Gloves",
+        "Umbrella"
+      ]
+    }
+  ],
+  "generalItems": [
+    {
+      "activity": "camping",
+      "items": [
+        "Tent",
+        "Sleeping Bag",
+        "Flashlight",
+        "Cooking Utensils",
+        "Campfire Starter",
+        "Camp Chairs",
+        "First Aid Kit",
+        "Bug Spray"
+      ]
+    },
+    {
+      "activity": "beach",
+      "items": [
+        "Beach Towel",
+        "Sunshade",
+        "Beach Ball",
+        "Snorkel",
+        "Sunscreen",
+        "Beach Umbrella",
+        "Flip Flops",
+        "Cooler"
+      ]
+    },
+    {
+      "activity": "hiking",
+      "items": [
+        "Backpack",
+        "Hiking Shoes",
+        "Map",
+        "Water Bottle",
+        "Compass",
+        "Trail Mix",
+        "Rain Cover",
+        "Emergency Whistle"
+      ]
+    },
+    {
+      "activity": "city exploration",
+      "items": [
+        "Comfortable Shoes",
+        "City Map",
+        "Camera",
+        "Water Bottle",
+        "Guidebook",
+        "Umbrella",
+        "Portable Charger",
+        "Travel Backpack"
+      ]
+    },
+    {
+      "activity": "road trip",
+      "items": [
+        "Road Atlas",
+        "Snacks",
+        "Car Charger",
+        "Pillow",
+        "Music Playlist",
+        "Emergency Kit",
+        "Spare Tire",
+        "Vehicle Documents"
+      ]
+    },
+    {
+      "activity": "skiing/snowboarding",
+      "items": [
+        "Skis/Snowboard",
+        "Ski/Snowboard Boots",
+        "Goggles",
+        "Helmet",
+        "Base Layers",
+        "Hand/Toe Warmers",
+        "Lift Pass",
+        "Snow Gloves"
+      ]
+    },
+    {
+      "activity": "cruise",
+      "items": [
+        "Luggage Tags",
+        "Swimsuit",
+        "Evening Wear",
+        "Sun Hat",
+        "Motion Sickness Medication",
+        "Travel Adapter",
+        "Formal Attire",
+        "Passport"
+      ]
+    },
+    {
+      "activity": "wildlife safari",
+      "items": [
+        "Binoculars",
+        "Camera with Telephoto Lens",
+        "Sun Hat",
+        "Insect Repellent",
+        "Safari Clothing",
+        "Field Guide",
+        "Travel Insurance",
+        "Vaccination Record"
+      ]
+    },
+    {
+      "activity": "fishing",
+      "items": [
+        "Fishing Rod",
+        "Bait",
+        "Fishing License",
+        "Tackle Box",
+        "Hat",
+        "Sunscreen",
+        "Life Vest"
+      ]
+    }
+  ],
+  "travelTypes": [
+    {
+      "type": "sightseeing",
+      "items": [
+        "Comfortable Shoes",
+        "Guidebook",
+        "Water Bottle",
+        "Sun Hat",
+        "Map",
+        "Snacks"
+      ],
+      "electronics": [
+        "Camera",
+        "Portable Charger"
+      ]
+    },
+    {
+      "type": "business",
+      "items": [
+        "Suit",
+        "Tie",
+        "Briefcase",
+        "Business Cards",
+        "Notepad"
+      ],
+      "electronics": [
+        "Laptop",
+        "Charger",
+        "Smartphone",
+        "Tablet"
+      ]
+    },
+    {
+      "type": "adventure",
+      "items": [
+        "Adventure Gear",
+        "Helmet",
+        "First Aid Kit",
+        "Compass",
+        "Multi-tool",
+        "Weather-appropriate Clothing"
+      ],
+      "electronics": [
+        "GoPro",
+        "GPS Device",
+        "Walkie-Talkie"
+      ]
+    },
+    {
+      "type": "leisure",
+      "items": [
+        "Swimsuit",
+        "Beach Hat",
+        "Sunglasses",
+        "Travel Guide",
+        "Relaxing Music Playlist",
+        "Books",
+        "Deck of Cards"
+      ],
+      "electronics": [
+        "Bluetooth Speaker",
+        "E-Reader"
+      ]
+    },
+    {
+      "type": "cultural",
+      "items": [
+        "Phrasebook",
+        "Comfortable Walking Shoes",
+        "Respectful Clothing",
+        "Cultural Etiquette Guide",
+        "Gifts for Hosts"
+      ],
+      "electronics": [
+        "Camera",
+        "Smartphone",
+        "Portable Translator"
+      ]
+    },
+    {
+      "type": "eco-tourism",
+      "items": [
+        "Reusable Water Bottle",
+        "Binoculars",
+        "Insect Repellent",
+        "Environmentally-friendly Toiletries",
+        "Sustainable Travel Guide"
+      ],
+      "electronics": [
+        "Solar Charger",
+        "Camera"
+      ]
+    },
+    {
+      "type": "backpacking",
+      "items": [
+        "Backpack",
+        "Travel Adapter",
+        "Money Belt",
+        "Quick-drying Towel",
+        "Hostel Guide",
+        "Sleeping Bag",
+        "Padlock"
+      ],
+      "electronics": [
+        "Smartphone",
+        "Power Bank"
+      ]
+    },
+    {
+      "type": "educational",
+      "items": [
+        "Notebook",
+        "Pen",
+        "Reading Material",
+        "Comfortable Shoes",
+        "Educational Program Agenda"
+      ],
+      "electronics": [
+        "Laptop/Tablet",
+        "Portable Charger"
+      ]
+    },
+    {
+      "type": "volunteer",
+      "items": [
+        "Volunteer Project Supplies",
+        "Work Gloves",
+        "Community Engagement Materials",
+        "Open Mindset",
+        "Local Language Phrasebook",
+        "Contact Information"
+      ],
+      "electronics": [
+        "Smartphone",
+        "Camera"
+      ]
+    },
+    {
+      "type": "medical",
+      "items": [
+        "Medical Documents",
+        "Prescriptions",
+        "First Aid Kit",
+        "Travel Insurance",
+        "Emergency Contact Info",
+        "Special Dietary Requirements"
+      ],
+      "electronics": [
+        "Smartphone",
+        "Charger"
+      ]
+    },
+    {
+      "type": "solo",
+      "items": [
+        "Safety Whistle",
+        "Self-defense Device",
+        "Local Maps",
+        "Self-confidence",
+        "Emergency Contact List"
+      ],
+      "electronics": [
+        "Portable Charger",
+        "Smartphone",
+        "Camera"
+      ]
+    }
+  ],
+  "toiletries": [
+    "Toothbrush",
+    "Toothpaste",
+    "Floss",
+    "Deodorant",
+    "Shampoo",
+    "Conditioner",
+    "Body wash",
+    "Face wash",
+    "Razor",
+    "Shaving cream",
+    "Moisturizer",
+    "Sunscreen",
+    "Lip balm",
+    "Hairbrush or comb",
+    "Makeup (if applicable)",
+    "Makeup remover (if applicable)",
+    "Feminine hygiene products (if applicable)",
+    "Contact lens solution (if applicable)",
+    "Eyeglasses or contacts (if applicable)",
+    "Hand sanitizer",
+    "Tissues",
+    "First aid kit",
+    "Prescriptions (if applicable)",
+    "Vitamins or supplements (if applicable)"
+  ]
+}

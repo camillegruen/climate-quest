@@ -61,6 +61,7 @@ Toggle Temperature and Wind Speed Units: Users can choose between Celsius and Fa
 ###  Environment Variables
 - `API_KEY`: 
    - API key to authenticate requests to the weather data provider.
+   - You can generate one by creating a Tomorrow.io account [here](https://app.tomorrow.io/home).
 
 ### Utility Modules
 - `travel_utils`: Contains the get_packing_list and adjust_dates functions.

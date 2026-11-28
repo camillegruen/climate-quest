@@ -81,7 +81,7 @@ Feel free to modify the description as needed, based on the specific usage of Po
 
 
 ```# Clone the repository
-git clone https://github.com/kuhmil/climate-quest.git
+git clone https://github.com/camillegruen/climate-quest.git
 
 # Change into the directory
 cd climate-quest-frontend
@@ -100,7 +100,7 @@ npm start
 
 
 ```# Clone the repository if you have not done so already
-git clone https://github.com/kuhmil/climate-quest.git
+git clone https://github.com/camillegruen/climate-quest.git
 
 # Change into the directory
 cd climate-quest-backend

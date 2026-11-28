@@ -2,7 +2,7 @@
 name = "climate-quest-backend"
 version = "0.1.0"
 description = ""
-authors = ["kuhmil <kuhmil06@gmail.com>"]
+authors = ["Camille Gruen <camille.s.gruen@gmail.com>"]
 readme = "README.md"
 packages = [{include = "climate_quest_backend"}]
 
